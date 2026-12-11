@@ -33,7 +33,7 @@
    const js=URL.createObjectURL(new Blob([payload.js],{type:'text/javascript'})),css=URL.createObjectURL(new Blob([payload.css],{type:'text/css'}));urls=[js,css];
    const pending=document.createElement('iframe');pending.id='demo-frame';pending.title='博兴金得源生产工作台';pending.allow='fullscreen';pending.setAttribute('allowfullscreen','');
    frame=pending;
-   pending.srcdoc='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>金得源 · 生产智能体 V2</title><link rel="stylesheet" href="'+css+'"></head><body><div id="root"></div><script>window.__BOXING_LOCK__=()=>parent.postMessage({type:"boxing-lock"},parent.location.origin);<\/script><script src="'+js+'"><\/script></body></html>';
+   pending.srcdoc='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>金得源 · 生产智能体 V3</title><link rel="stylesheet" href="'+css+'"></head><body><div id="root"></div><script>window.__BOXING_LOCK__=()=>parent.postMessage({type:"boxing-lock"},parent.location.origin);<\/script><script src="'+js+'"><\/script></body></html>';
    input.value='';input.type='password';toggle.textContent='显示';toggle.setAttribute('aria-label','显示密码');toggle.setAttribute('aria-pressed','false');
    document.body.append(pending);document.body.classList.add('app-open');
    expires=Date.now()+8*60*60*1000;timer=setTimeout(()=>lock('本次访问已到期，请重新输入密码。'),8*60*60*1000);

@@ -1,3 +1,3 @@
-# Boxing Jindeyuan process and quality DEMO V2
+# Boxing Jindeyuan V3
 
-Password-encrypted demonstration with synthetic batch, inspection and financial data. Raw drawings, document text, field records and credentials are excluded.
+Password-encrypted demonstration. Synthetic batch and quality data. No raw manufacturing attachments or access credentials.
